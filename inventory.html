@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory - Backoffice</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/backoffice.css">
+</head>
+<body>
+
+  <div class="backoffice-layout">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="sidebar-logo"><img src="images/logo-stackly.webp" alt="Logo"></a>
+      </div>
+      <div class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path><path d="M9 22V12h6v10"></path></svg> Dashboard</a>
+        <a href="inventory.html" class="sidebar-link active"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> Inventory</a>
+        <a href="bookings.html" class="sidebar-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg> Bookings</a>
+        <a href="inquiries.html" class="sidebar-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg> Inquiries</a>
+        <a href="reports.html" class="sidebar-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"></path></svg> Reports</a>
+        <a href="users.html" class="sidebar-link admin-only"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg> Users</a>
+      </div>
+      <div class="sidebar-footer">
+        <div class="user-info">
+          <div class="avatar" id="user-avatar"></div>
+          <div><div style="font-weight:600; font-size:0.9rem;" id="user-name"></div><div style="color:var(--text-secondary); font-size:0.8rem;" id="user-role"></div></div>
+        </div>
+        <button onclick="logout()" class="btn btn-outline" style="width:100%; padding:0.5rem; font-size:0.85rem;">Logout</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="topbar">
+        <h1 class="page-title">Manage Inventory</h1>
+        <a href="404.html" class="btn btn-primary" style="padding:0.5rem 1rem;">+ Add Vehicle</a>
+      </div>
+      
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; margin-bottom:1rem;">
+          <input type="text" class="form-control" placeholder="Search inventory..." style="max-width:300px; padding:0.5rem;">
+          <button class="btn btn-outline" style="padding:0.5rem;">Filter</button>
+        </div>
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Image</th>
+                <th>Make & Model</th>
+                <th>Price</th>
+                <th>Mileage</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><img src="images/car-red-sports.webp" alt="Red Sports" style="width:60px; height:40px; object-fit:cover; border-radius:4px;"></td>
+                <td>Red Velocity GT (2024)</td>
+                <td>$85,000</td>
+                <td>12,500 mi</td>
+                <td><span style="color:#22c55e; font-weight:600;">Available</span></td>
+                <td><a href="404.html" style="color:var(--text-secondary); margin-right:1rem;">Edit</a><a href="404.html" style="color:red;">Delete</a></td>
+              </tr>
+              <tr>
+                <td><img src="images/car-white-sedan.webp" alt="White Sedan" style="width:60px; height:40px; object-fit:cover; border-radius:4px;"></td>
+                <td>Pearl White Executive (2023)</td>
+                <td>$42,500</td>
+                <td>8,200 mi</td>
+                <td><span style="color:#22c55e; font-weight:600;">Available</span></td>
+                <td><a href="404.html" style="color:var(--text-secondary); margin-right:1rem;">Edit</a><a href="404.html" style="color:red;">Delete</a></td>
+              </tr>
+              <tr>
+                <td><img src="images/car-black-suv.webp" alt="Black SUV" style="width:60px; height:40px; object-fit:cover; border-radius:4px;"></td>
+                <td>Obsidian Terrain XL (2022)</td>
+                <td>$68,900</td>
+                <td>15,000 mi</td>
+                <td><span style="color:#eab308; font-weight:600;">Reserved</span></td>
+                <td><a href="404.html" style="color:var(--text-secondary); margin-right:1rem;">Edit</a><a href="404.html" style="color:red;">Delete</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/backoffice.js"></script>
+</body>
+</html>

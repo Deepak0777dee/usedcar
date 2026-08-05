@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - Premium Used Cars</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/backoffice.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <div class="auth-card glass-panel gsap-reveal">
+      <a href="index.html" class="auth-logo">
+        <img src="images/logo-stackly.webp" alt="Premium Used Cars">
+      </a>
+      
+      <h2 class="auth-title">Create an Account</h2>
+      <p class="auth-subtitle">Join us to access exclusive features and manage your profile.</p>
+      
+      <form class="auth-form" onsubmit="event.preventDefault(); window.location.href='login.html';">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="John Doe" pattern="^[A-Za-z\s]+$" title="Name must contain only alphabets" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="john@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Confirm Password</label>
+          <input type="password" class="form-control" placeholder="••••••••" required>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign Up</button>
+      </form>
+      
+      <p style="text-align:center; margin-top: 2rem; color:var(--text-secondary); font-size:0.9rem;">
+        Already have an account? <a href="login.html" style="color:var(--text-primary); font-weight:600;">Sign In</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

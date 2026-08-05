@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Premium Used Cars</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/backoffice.css">
+</head>
+<body>
+
+  <div class="auth-page">
+    <div class="auth-card glass-panel gsap-reveal">
+      <a href="index.html" class="auth-logo">
+        <img src="images/logo-stackly.webp" alt="Premium Used Cars">
+      </a>
+      
+      <h2 class="auth-title">Welcome Back</h2>
+      <p class="auth-subtitle">Sign in to manage your inventory and bookings.</p>
+      
+      <form class="auth-form" onsubmit="doLogin(event)">
+        <!-- Role Selection Mock -->
+        <div class="form-group" style="display:flex; gap:1rem; margin-bottom: 2rem; justify-content:center;">
+          <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;">
+            <input type="radio" name="role" value="Admin" checked> Admin
+          </label>
+          <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;">
+            <input type="radio" name="role" value="Staff"> Staff
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="admin@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 0.5rem;">
+            <label class="form-label" style="margin:0;">Password</label>
+            <a href="404.html" style="font-size:0.85rem; color:var(--accent);">Forgot password?</a>
+          </div>
+          <input type="password" id="loginPass" class="form-control" placeholder="••••••••" required>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Sign In</button>
+      </form>
+      
+      <p style="text-align:center; margin-top: 2rem; color:var(--text-secondary); font-size:0.9rem;">
+        Don't have an account? <a href="signup.html" style="color:var(--text-primary); font-weight:600;">Sign Up</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/backoffice.js"></script>
+</body>
+</html>

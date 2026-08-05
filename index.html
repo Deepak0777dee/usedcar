@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Used Cars - Elevate Your Drive</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="page-loader">
+    <div class="loader-brand" data-text="PREMIUM">PREMIUM</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo-stackly.webp" alt="Premium Used Cars Logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Inventory</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="sustainability.html">Sustainability</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Portal Login</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="cars.html">Inventory</a>
+    <a href="benefits.html">Benefits</a>
+    <a href="sustainability.html">Sustainability</a>
+    <a href="contact.html">Contact</a>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-primary">Portal Login</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <header style="position:relative; height:100vh; display:flex; align-items:center; justify-content:center; overflow:hidden;">
+    <div style="position:absolute; inset:0; z-index:-1;">
+      <img src="images/hero-car.webp" alt="Hero Car" style="width:100%; height:100%; object-fit:cover; filter: brightness(0.6);">
+      <div style="position:absolute; inset:0; background: linear-gradient(to top, var(--bg-dark), transparent);"></div>
+    </div>
+    
+    <div class="container" style="text-align:center; position:relative; z-index:2; margin-top:4rem;">
+      <span class="gsap-reveal" style="display:inline-block; padding:0.5rem 1rem; background:rgba(249,115,22,0.1); color:var(--accent); border-radius:2rem; font-weight:600; font-size:0.9rem; margin-bottom:1.5rem; border:1px solid rgba(249,115,22,0.2);">The Future of Driving is Here</span>
+      <h1 class="gsap-reveal" style="font-size: clamp(3rem, 6vw, 5.5rem); margin-bottom:1.5rem; text-transform:uppercase; letter-spacing: -0.04em;">Unleash Your <br><span class="text-accent">Ultimate Drive</span></h1>
+      <p class="gsap-reveal" style="font-size: 1.25rem; color:var(--text-secondary); max-width:600px; margin:0 auto 2.5rem;">Experience unmatched performance, luxury, and reliability with our curated selection of premium pre-owned vehicles.</p>
+      <div class="gsap-reveal" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="cars.html" class="btn btn-primary">Browse Collection</a>
+        <a href="benefits.html" class="btn btn-outline">Why Choose Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Animated Parallax Section -->
+  <section style="padding: 10rem 0; position:relative;">
+    <div class="container">
+      <div style="display:grid; grid-template-columns: 1fr; gap: 4rem; align-items:center;">
+        <div class="gsap-reveal" style="text-align:center; max-width:800px; margin:0 auto;">
+          <h2 style="font-size: 3rem; margin-bottom:1.5rem;">Beyond Just Transportation. <br>It's an <span class="text-accent">Experience</span>.</h2>
+          <p style="color:var(--text-secondary); font-size:1.1rem; margin-bottom:3rem;">Every vehicle in our showroom has undergone a rigorous 300-point inspection to ensure that your next journey is not only safe, but absolutely thrilling.</p>
+        </div>
+      </div>
+      
+      <!-- Interactive Grid -->
+      <div class="gsap-stagger-group" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:2rem; margin-top:2rem;">
+        <div class="glass-panel" style="padding: 2.5rem; text-align:center; position:relative; overflow:hidden;">
+          <div style="width:64px; height:64px; background:rgba(249,115,22,0.1); color:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem;">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Competitive Pricing</h3>
+          <p style="color:var(--text-secondary); font-size:0.95rem;">We offer the most aggressive pricing in the market without compromising on vehicle quality or customer service.</p>
+        </div>
+        
+        <div class="glass-panel" style="padding: 2.5rem; text-align:center;">
+          <div style="width:64px; height:64px; background:rgba(249,115,22,0.1); color:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem;">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          </div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Premium Warranty</h3>
+          <p style="color:var(--text-secondary); font-size:0.95rem;">Drive with peace of mind. All our vehicles come with an extended warranty covering major mechanical and electrical components.</p>
+        </div>
+
+        <div class="glass-panel" style="padding: 2.5rem; text-align:center;">
+          <div style="width:64px; height:64px; background:rgba(249,115,22,0.1); color:var(--accent); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem;">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Instant Approval</h3>
+          <p style="color:var(--text-secondary); font-size:0.95rem;">Get approved for financing in minutes. Our streamlined process ensures you get behind the wheel faster than ever.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Inventory Preview -->
+  <section style="padding: 8rem 0; background: var(--bg-card);">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:4rem;" class="gsap-reveal">
+        <div>
+          <h2 style="font-size:2.5rem; margin-bottom:0.5rem;">Featured <span class="text-accent">Collection</span></h2>
+          <p style="color:var(--text-secondary);">Handpicked models ready for the road.</p>
+        </div>
+        <a href="cars.html" class="btn btn-outline" style="display:none; @media(min-width:768px){display:inline-flex;}">View All Inventory</a>
+      </div>
+      
+      <div class="gsap-stagger-group" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:2rem;">
+        
+        <!-- Car Card 1 -->
+        <div style="border-radius:var(--radius-lg); overflow:hidden; background:var(--bg-dark); border:1px solid var(--border); transition: transform 0.3s ease;">
+          <div style="position:relative; height:240px; overflow:hidden;">
+            <img src="images/car-red-sports.webp" alt="Red Sports Car" style="width:100%; height:100%; object-fit:cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <span style="position:absolute; top:1rem; right:1rem; background:rgba(0,0,0,0.8); padding:0.3rem 0.8rem; border-radius:1rem; font-size:0.8rem; font-weight:600;">2024 Model</span>
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-size:1.3rem; margin-bottom:0.5rem;">Red Velocity GT</h3>
+            <p style="color:var(--accent); font-size:1.5rem; font-weight:700; margin-bottom:1rem;">$85,000</p>
+            <div style="display:flex; justify-content:space-between; color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.5rem; border-top:1px solid var(--border); padding-top:1rem;">
+              <span>12,500 mi</span>
+              <span>V8 Engine</span>
+              <span>Automatic</span>
+            </div>
+            <a href="404.html" class="btn btn-primary" style="width:100%;">View Details</a>
+          </div>
+        </div>
+
+        <!-- Car Card 2 -->
+        <div style="border-radius:var(--radius-lg); overflow:hidden; background:var(--bg-dark); border:1px solid var(--border); transition: transform 0.3s ease;">
+          <div style="position:relative; height:240px; overflow:hidden;">
+            <img src="images/car-white-sedan.webp" alt="White Sedan" style="width:100%; height:100%; object-fit:cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <span style="position:absolute; top:1rem; right:1rem; background:rgba(0,0,0,0.8); padding:0.3rem 0.8rem; border-radius:1rem; font-size:0.8rem; font-weight:600;">Hybrid</span>
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-size:1.3rem; margin-bottom:0.5rem;">Pearl White Executive</h3>
+            <p style="color:var(--accent); font-size:1.5rem; font-weight:700; margin-bottom:1rem;">$42,500</p>
+            <div style="display:flex; justify-content:space-between; color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.5rem; border-top:1px solid var(--border); padding-top:1rem;">
+              <span>8,200 mi</span>
+              <span>Hybrid 2.5L</span>
+              <span>Automatic</span>
+            </div>
+            <a href="404.html" class="btn btn-primary" style="width:100%;">View Details</a>
+          </div>
+        </div>
+
+        <!-- Car Card 3 -->
+        <div style="border-radius:var(--radius-lg); overflow:hidden; background:var(--bg-dark); border:1px solid var(--border); transition: transform 0.3s ease;">
+          <div style="position:relative; height:240px; overflow:hidden;">
+            <img src="images/car-black-suv.webp" alt="Black SUV" style="width:100%; height:100%; object-fit:cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+            <span style="position:absolute; top:1rem; right:1rem; background:rgba(0,0,0,0.8); padding:0.3rem 0.8rem; border-radius:1rem; font-size:0.8rem; font-weight:600;">AWD</span>
+          </div>
+          <div style="padding:1.5rem;">
+            <h3 style="font-size:1.3rem; margin-bottom:0.5rem;">Obsidian Terrain XL</h3>
+            <p style="color:var(--accent); font-size:1.5rem; font-weight:700; margin-bottom:1rem;">$68,900</p>
+            <div style="display:flex; justify-content:space-between; color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.5rem; border-top:1px solid var(--border); padding-top:1rem;">
+              <span>15,000 mi</span>
+              <span>V6 Twin Turbo</span>
+              <span>8-Speed Auto</span>
+            </div>
+            <a href="404.html" class="btn btn-primary" style="width:100%;">View Details</a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div style="text-align:center; margin-top:3rem; display:block; @media(min-width:768px){display:none;}">
+        <a href="cars.html" class="btn btn-outline">View All Inventory</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee Section -->
+  <section class="marquee-wrapper">
+    <div class="marquee-content">
+      <div class="marquee-item">Porsche</div>
+      <div class="marquee-item">Mercedes-Benz</div>
+      <div class="marquee-item">BMW</div>
+      <div class="marquee-item">Audi</div>
+      <div class="marquee-item">Lexus</div>
+      <div class="marquee-item">Tesla</div>
+      <!-- Duplicate for infinite effect -->
+      <div class="marquee-item">Porsche</div>
+      <div class="marquee-item">Mercedes-Benz</div>
+      <div class="marquee-item">BMW</div>
+      <div class="marquee-item">Audi</div>
+      <div class="marquee-item">Lexus</div>
+      <div class="marquee-item">Tesla</div>
+    </div>
+  </section>
+
+  <!-- Horizontal Scroll Gallery (Premium Feature) -->
+  <section class="horizontal-scroll-container" style="padding: 10vh 0;">
+    <div class="container" style="margin-bottom: 2rem;">
+      <h2 class="gsap-reveal" style="font-size:3rem; font-weight:800;">Curated <span class="text-accent">Collection</span></h2>
+      <p class="gsap-reveal" style="color:var(--text-secondary); font-size:1.2rem;">Scroll to explore our finest hand-picked vehicles.</p>
+    </div>
+    
+    <div class="horizontal-scroll-wrapper">
+      <!-- Panel 1 -->
+      <div class="horizontal-panel">
+        <div class="horizontal-content glass-panel" style="padding:3rem;">
+          <div class="horizontal-img-wrap">
+            <img src="images/car-orange-sports.webp" alt="Orange Sports Car">
+          </div>
+          <div>
+            <h3 style="font-size:2.5rem; margin-bottom:1rem;">Supercar Performance</h3>
+            <p style="color:var(--text-secondary); font-size:1.1rem; margin-bottom:1.5rem;">Experience unmatched acceleration and precision engineering with our selection of exotic sports cars.</p>
+            <a href="cars.html" class="btn btn-outline">Explore Exotics</a>
+          </div>
+        </div>
+      </div>
+      <!-- Panel 2 -->
+      <div class="horizontal-panel">
+        <div class="horizontal-content glass-panel" style="padding:3rem;">
+          <div class="horizontal-img-wrap">
+            <img src="images/car-green-ev.webp" alt="Green EV">
+          </div>
+          <div>
+            <h3 style="font-size:2.5rem; margin-bottom:1rem;">Electric Innovation</h3>
+            <p style="color:var(--text-secondary); font-size:1.1rem; margin-bottom:1.5rem;">Join the sustainable revolution without sacrificing luxury or performance. Browse our high-end EVs.</p>
+            <a href="cars.html" class="btn btn-outline">Explore EVs</a>
+          </div>
+        </div>
+      </div>
+      <!-- Panel 3 -->
+      <div class="horizontal-panel">
+        <div class="horizontal-content glass-panel" style="padding:3rem;">
+          <div class="horizontal-img-wrap">
+            <img src="images/car-black-suv.webp" alt="Black SUV">
+          </div>
+          <div>
+            <h3 style="font-size:2.5rem; margin-bottom:1rem;">Executive Comfort</h3>
+            <p style="color:var(--text-secondary); font-size:1.1rem; margin-bottom:1.5rem;">Command the road in ultimate comfort. Discover our range of premium SUVs and executive sedans.</p>
+            <a href="cars.html" class="btn btn-outline">Explore Executive</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Process Section -->
+  <section style="padding: 8rem 0; background:var(--bg-card);">
+    <div class="container text-center">
+      <span class="gsap-reveal" style="display:inline-block; padding:0.5rem 1rem; background:rgba(249,115,22,0.1); color:var(--accent); border-radius:2rem; font-weight:600; font-size:0.9rem; margin-bottom:1.5rem; border:1px solid rgba(249,115,22,0.2);">Simple. Transparent. Fast.</span>
+      <h2 class="gsap-reveal" style="font-size:3rem; margin-bottom:4rem;">The Premium <span class="text-accent">Process</span></h2>
+      
+      <div class="gsap-stagger-group" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:3rem;">
+        <div class="glass-panel" style="padding:3rem; position:relative;">
+          <div style="font-size:4rem; font-weight:900; color:var(--bg-dark); -webkit-text-stroke:1px rgba(255,255,255,0.1); position:absolute; top:-1rem; right:1rem; opacity:0.5;">01</div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Browse & Select</h3>
+          <p style="color:var(--text-secondary);">Explore our meticulously curated inventory online or schedule a VIP viewing at our showroom.</p>
+        </div>
+        <div class="glass-panel" style="padding:3rem; position:relative;">
+          <div style="font-size:4rem; font-weight:900; color:var(--bg-dark); -webkit-text-stroke:1px rgba(255,255,255,0.1); position:absolute; top:-1rem; right:1rem; opacity:0.5;">02</div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Review & Finance</h3>
+          <p style="color:var(--text-secondary);">Review the comprehensive 300-point inspection and history report. Secure competitive financing instantly.</p>
+        </div>
+        <div class="glass-panel" style="padding:3rem; position:relative;">
+          <div style="font-size:4rem; font-weight:900; color:var(--bg-dark); -webkit-text-stroke:1px rgba(255,255,255,0.1); position:absolute; top:-1rem; right:1rem; opacity:0.5;">03</div>
+          <h3 style="font-size:1.5rem; margin-bottom:1rem;">Drive & Enjoy</h3>
+          <p style="color:var(--text-secondary);">Take delivery anywhere nationwide. Enjoy peace of mind with our 7-day return guarantee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section style="padding: 8rem 0; background:var(--bg-dark);">
+    <div class="container">
+      <h2 class="gsap-reveal" style="font-size:2.5rem; text-align:center; margin-bottom:4rem;">What Our <span class="text-accent">Clients Say</span></h2>
+      <div class="gsap-stagger-group" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:2rem;">
+        <div class="glass-panel" style="padding:2.5rem;">
+          <div style="display:flex; gap:0.25rem; color:var(--accent); margin-bottom:1rem;">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+          </div>
+          <p style="font-size:1.1rem; color:var(--text-secondary); margin-bottom:2rem; font-style:italic;">"The most seamless car buying experience I've ever had. The vehicle was in immaculate condition, and the nationwide delivery was flawless."</p>
+          <div style="font-weight:700;">Sarah Jenkins</div>
+          <div style="color:var(--text-secondary); font-size:0.85rem;">Bought a Pearl White Executive</div>
+        </div>
+        <div class="glass-panel" style="padding:2.5rem;">
+          <div style="display:flex; gap:0.25rem; color:var(--accent); margin-bottom:1rem;">
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
+          </div>
+          <p style="font-size:1.1rem; color:var(--text-secondary); margin-bottom:2rem; font-style:italic;">"Absolute transparency. They showed me the 300-point inspection report before I even asked. Very professional team."</p>
+          <div style="font-weight:700;">Michael Chen</div>
+          <div style="color:var(--text-secondary); font-size:0.85rem;">Bought an Obsidian Terrain XL</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section style="padding: 10rem 0; position:relative; overflow:hidden;">
+    <div style="position:absolute; inset:0; background:var(--accent); opacity:0.05; z-index:-1;"></div>
+    <div class="container" style="text-align:center; max-width:700px;">
+      <h2 class="gsap-reveal" style="font-size:3rem; margin-bottom:1.5rem;">Ready to upgrade your lifestyle?</h2>
+      <p class="gsap-reveal" style="color:var(--text-secondary); font-size:1.15rem; margin-bottom:2.5rem;">Schedule a test drive today or consult with our experts to find the perfect vehicle matching your ambition.</p>
+      <a href="contact.html" class="btn btn-primary gsap-reveal" style="font-size:1.1rem; padding: 1rem 2.5rem;">Book a Test Drive</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-stackly.webp" alt="Premium Used Cars" style="height:40px; margin-bottom:1rem;">
+          <p>We redefine the used car buying experience with uncompromising quality, transparency, and premium service.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cars.html">Inventory</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="sustainability.html">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="404.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="404.html">Careers</a></li>
+            <li><a href="404.html">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul style="color:var(--text-secondary); font-size:0.95rem;">
+            <li style="display:flex; gap:0.5rem;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg> 123 Premium Blvd, Beverly Hills, CA 90210</li>
+            <li style="display:flex; gap:0.5rem; margin-top:0.5rem;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg> contact@premiumusedcars.com</li>
+            <li style="display:flex; gap:0.5rem; margin-top:0.5rem;"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg> +1 (555) 123-4567</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Premium Used Cars. All Rights Reserved.</p>
+        <div style="display:flex; gap:1.5rem;">
+          <a href="404.html">Privacy Policy</a>
+          <a href="404.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
