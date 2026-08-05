@@ -14,10 +14,12 @@ function checkAuth() {
   const nameEl = document.getElementById('user-name');
   const roleEl = document.getElementById('user-role');
   const avatarEl = document.getElementById('user-avatar');
+  const emailEl = document.getElementById('user-email');
   
   if (nameEl) nameEl.textContent = user.name;
   if (roleEl) roleEl.textContent = user.role;
   if (avatarEl) avatarEl.textContent = user.name.charAt(0).toUpperCase();
+  if (emailEl) emailEl.textContent = user.email;
 
   // Route protection (mock)
   const currentPage = window.location.pathname.split('/').pop();
@@ -64,4 +66,23 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.add('active');
     }
   });
+
+  // Mobile sidebar overlay handling
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.querySelector('.sidebar-overlay');
+  const hamburger = document.getElementById('hamburger-btn');
+  
+  function openSidebar() {
+    if (sidebar) sidebar.classList.add('open');
+    if (overlay) overlay.style.display = 'block';
+  }
+  function closeSidebar() {
+    if (sidebar) sidebar.classList.remove('open');
+    if (overlay) overlay.style.display = 'none';
+  }
+  
+  if (hamburger) hamburger.addEventListener('click', () => {
+    sidebar && sidebar.classList.contains('open') ? closeSidebar() : openSidebar();
+  });
+  if (overlay) overlay.addEventListener('click', closeSidebar);
 });

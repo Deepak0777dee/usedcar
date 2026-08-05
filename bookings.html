@@ -8,10 +8,8 @@
   <link rel="stylesheet" href="css/backoffice.css">
 </head>
 <body>
-
   <div class="backoffice-layout">
-    
-    <aside class="sidebar">
+    <aside class="sidebar" id="sidebar">
       <div class="sidebar-header"><a href="index.html" class="sidebar-logo"><img src="images/logo-stackly.webp" alt="Logo"></a></div>
       <div class="sidebar-nav">
         <a href="dashboard.html" class="sidebar-link"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path><path d="M9 22V12h6v10"></path></svg> Dashboard</a>
@@ -22,46 +20,74 @@
         <a href="users.html" class="sidebar-link admin-only"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg> Users</a>
       </div>
       <div class="sidebar-footer">
-        <div class="user-info">
-          <div class="avatar" id="user-avatar"></div>
-          <div><div style="font-weight:600; font-size:0.9rem;" id="user-name"></div><div style="color:var(--text-secondary); font-size:0.8rem;" id="user-role"></div></div>
-        </div>
-        <button onclick="logout()" class="btn btn-outline" style="width:100%; padding:0.5rem; font-size:0.85rem;">Logout</button>
+        <div class="user-info"><div class="avatar" id="user-avatar"></div><div><div style="font-weight:600; font-size:0.85rem;" id="user-name"></div><div style="color:var(--text-secondary); font-size:0.75rem;" id="user-role"></div><div style="font-size:0.7rem; color:var(--text-secondary); word-break:break-all;" id="user-email"></div></div></div>
+        <button onclick="logout()" class="btn btn-outline" style="width:100%; padding:0.4rem; font-size:0.8rem;">Logout</button>
       </div>
     </aside>
+    <div class="sidebar-overlay" onclick="document.getElementById('sidebar').classList.remove('open'); this.style.display='none';"></div>
 
     <main class="main-content">
-      <div class="topbar"><h1 class="page-title">Test Drives & Bookings</h1></div>
+      <div class="topbar">
+        <button type="button" class="backoffice-menu-toggle" id="hamburger-btn" style="padding:0.4rem 0.5rem; border:none; background:transparent; color:var(--text-primary); cursor:pointer;"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button>
+        <h1 class="page-title">Test Drives & Bookings</h1>
+        <a href="404.html" class="btn btn-primary" style="padding:0.4rem 0.75rem; font-size:0.85rem;">+ New Booking</a>
+      </div>
+
+      <!-- Booking Stats -->
+      <div class="dashboard-stats">
+        <div class="stat-card">
+          <div class="stat-icon" style="background:rgba(59,130,246,0.1); color:#3b82f6;"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg></div>
+          <div><div class="stat-value">32</div><div class="stat-label">Total Bookings</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:rgba(234,179,8,0.1); color:#eab308;"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg></div>
+          <div><div class="stat-value">8</div><div class="stat-label">Upcoming Today</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:rgba(34,197,94,0.1); color:#22c55e;"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg></div>
+          <div><div class="stat-value">21</div><div class="stat-label">Completed</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:rgba(239,68,68,0.1); color:#ef4444;"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"></path></svg></div>
+          <div><div class="stat-value">3</div><div class="stat-label">Cancelled</div></div>
+        </div>
+      </div>
+
+      <!-- Today's Schedule -->
+      <div class="card" style="margin-bottom:1.25rem;">
+        <h3 style="margin-bottom:1rem; font-size:1rem;">Today's Schedule — Oct 25, 2026</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <div style="display:flex; align-items:center; gap:0.75rem; padding:0.75rem; background:rgba(249,115,22,0.05); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:var(--radius);">
+            <div style="font-weight:700; color:var(--accent); min-width:60px;">10:00 AM</div>
+            <div style="flex:1; min-width:0;"><div style="font-size:0.9rem; font-weight:600;">John Doe — Test Drive</div><div style="font-size:0.8rem; color:var(--text-secondary);">Red Velocity GT • Beverly Hills Showroom</div></div>
+            <span class="badge badge-pending">Upcoming</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem; padding:0.75rem; background:rgba(249,115,22,0.05); border:1px solid var(--border); border-left:3px solid #3b82f6; border-radius:var(--radius);">
+            <div style="font-weight:700; color:#3b82f6; min-width:60px;">11:30 AM</div>
+            <div style="flex:1; min-width:0;"><div style="font-size:0.9rem; font-weight:600;">Emily Davis — Purchase Meeting</div><div style="font-size:0.8rem; color:var(--text-secondary);">Pearl White Executive • Finance Office</div></div>
+            <span class="badge badge-info">In Progress</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:0.75rem; padding:0.75rem; background:rgba(249,115,22,0.05); border:1px solid var(--border); border-left:3px solid #22c55e; border-radius:var(--radius);">
+            <div style="font-weight:700; color:#22c55e; min-width:60px;">02:00 PM</div>
+            <div style="flex:1; min-width:0;"><div style="font-size:0.9rem; font-weight:600;">Jane Smith — Vehicle Pickup</div><div style="font-size:0.8rem; color:var(--text-secondary);">Pearl White Executive • Delivery Bay</div></div>
+            <span class="badge badge-success">Confirmed</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- All Bookings Table -->
       <div class="card">
+        <h3 style="margin-bottom:1rem; font-size:1rem;">All Bookings</h3>
         <div class="table-responsive">
           <table>
-            <thead>
-              <tr>
-                <th>Customer</th>
-                <th>Vehicle</th>
-                <th>Date & Time</th>
-                <th>Type</th>
-                <th>Status</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Customer</th><th>Vehicle</th><th>Date & Time</th><th>Type</th><th>Status</th><th>Actions</th></tr></thead>
             <tbody>
-              <tr>
-                <td>John Doe</td>
-                <td>Red Velocity GT</td>
-                <td>Oct 25, 2026 - 10:00 AM</td>
-                <td>Test Drive</td>
-                <td><span style="color:#eab308; background:rgba(234,179,8,0.1); padding:0.25rem 0.5rem; border-radius:1rem; font-size:0.8rem;">Upcoming</span></td>
-                <td><a href="404.html" class="btn btn-outline" style="padding:0.25rem 0.5rem; font-size:0.8rem;">Manage</a></td>
-              </tr>
-              <tr>
-                <td>Jane Smith</td>
-                <td>Pearl White Executive</td>
-                <td>Oct 24, 2026 - 02:00 PM</td>
-                <td>Purchase Meeting</td>
-                <td><span style="color:#22c55e; background:rgba(34,197,94,0.1); padding:0.25rem 0.5rem; border-radius:1rem; font-size:0.8rem;">Completed</span></td>
-                <td><a href="404.html" class="btn btn-outline" style="padding:0.25rem 0.5rem; font-size:0.8rem;">Manage</a></td>
-              </tr>
+              <tr><td>John Doe</td><td>Red Velocity GT</td><td>Oct 25, 10:00 AM</td><td>Test Drive</td><td><span class="badge badge-pending">Upcoming</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
+              <tr><td>Emily Davis</td><td>Pearl White Executive</td><td>Oct 25, 11:30 AM</td><td>Purchase</td><td><span class="badge badge-info">In Progress</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
+              <tr><td>Jane Smith</td><td>Pearl White Executive</td><td>Oct 25, 02:00 PM</td><td>Pickup</td><td><span class="badge badge-success">Confirmed</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
+              <tr><td>Robert Kim</td><td>Obsidian Terrain XL</td><td>Oct 26, 09:00 AM</td><td>Test Drive</td><td><span class="badge badge-pending">Upcoming</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
+              <tr><td>Diana Prince</td><td>Amber Inferno RS</td><td>Oct 24, 03:00 PM</td><td>Test Drive</td><td><span class="badge badge-success">Completed</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
+              <tr><td>Clark Kent</td><td>Emerald EV One</td><td>Oct 23, 11:00 AM</td><td>Purchase</td><td><span class="badge badge-danger">Cancelled</span></td><td><a href="404.html" class="btn btn-outline" style="padding:0.2rem 0.5rem; font-size:0.75rem;">Manage</a></td></tr>
             </tbody>
           </table>
         </div>

@@ -51,9 +51,12 @@
     <div class="container">
       <div class="gsap-reveal">
         <div style="font-size: 8rem; font-weight:800; color:var(--accent); line-height:1;">404</div>
-        <h1 style="font-size: 2.5rem; margin-bottom:1rem;">Lost on the Road</h1>
+        <h1 style="font-size: clamp(1.75rem, 5vw, 2.5rem); margin-bottom:1rem;">Lost on the Road</h1>
         <p style="color:var(--text-secondary); font-size:1.1rem; margin-bottom:2rem; max-width:500px; margin-left:auto; margin-right:auto;">The page you are looking for does not exist or has been moved to a new destination.</p>
-        <a href="index.html" class="btn btn-primary">Return to Showroom</a>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <button onclick="history.back()" class="btn btn-outline">Go Back</button>
+          <a href="index.html" class="btn btn-primary">Return to Showroom</a>
+        </div>
       </div>
     </div>
   </section>

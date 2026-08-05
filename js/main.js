@@ -73,20 +73,23 @@ document.addEventListener('DOMContentLoaded', () => {
   // GSAP Animations
   if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     gsap.registerPlugin(ScrollTrigger);
+    
+    // Mark body so CSS knows GSAP is active
+    document.body.classList.add('gsap-loaded');
 
-    // Standard reveal
+    // Standard reveal — fromTo so GSAP itself sets the initial state
     const reveals = gsap.utils.toArray('.gsap-reveal');
     reveals.forEach(reveal => {
       gsap.fromTo(reveal, 
-        { y: 50, opacity: 0 },
+        { y: 40, opacity: 0 },
         {
           y: 0, 
           opacity: 1,
-          duration: 1,
+          duration: 0.9,
           ease: 'power3.out',
           scrollTrigger: {
             trigger: reveal,
-            start: 'top 90%',
+            start: 'top 92%',
             toggleActions: 'play none none none'
           }
         }
@@ -97,17 +100,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const horizontalContainer = document.querySelector('.horizontal-scroll-container');
     if (horizontalContainer) {
       const wrapper = document.querySelector('.horizontal-scroll-wrapper');
-      
-      // Calculate how far to move the wrapper. We need to move it by its total width minus the viewport width.
       let moveAmount = () => -(wrapper.scrollWidth - window.innerWidth);
-      
       gsap.to(wrapper, {
         x: moveAmount,
         ease: "none",
         scrollTrigger: {
           trigger: horizontalContainer,
           pin: true,
-          scrub: 1, // Smooth scrubbing
+          scrub: 1,
           end: () => "+=" + (wrapper.scrollWidth - window.innerWidth),
           invalidateOnRefresh: true
         }
@@ -120,20 +120,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = parseFloat(counter.getAttribute('data-target'));
       const prefix = counter.getAttribute('data-prefix') || '';
       const suffix = counter.getAttribute('data-suffix') || '';
-      const duration = 2; // seconds
-      
       gsap.to(counter, {
-        scrollTrigger: {
-          trigger: counter,
-          start: 'top 90%',
-          once: true
-        },
+        scrollTrigger: { trigger: counter, start: 'top 90%', once: true },
         innerHTML: target,
-        duration: duration,
+        duration: 2,
         ease: 'power2.out',
         snap: { innerHTML: 1 },
         onUpdate: function() {
-          // Format with prefix/suffix and handle decimals if original target was float
           const val = Number(this.targets()[0].innerHTML);
           counter.innerHTML = prefix + (Number.isInteger(target) ? val : val.toFixed(1)) + suffix;
         }
@@ -145,25 +138,28 @@ document.addEventListener('DOMContentLoaded', () => {
     staggerGroups.forEach(group => {
       const items = group.children;
       gsap.fromTo(items, 
-        { y: 50, opacity: 0 },
+        { y: 40, opacity: 0 },
         {
           y: 0,
           opacity: 1,
-          duration: 0.8,
-          stagger: 0.2,
+          duration: 0.7,
+          stagger: 0.15,
           ease: 'power3.out',
           scrollTrigger: {
             trigger: group,
-            start: 'top 85%',
+            start: 'top 88%',
             toggleActions: 'play none none none'
           }
         }
       );
     });
     
-    // Refresh ScrollTrigger after fonts/images load
-    window.addEventListener('load', () => {
-      ScrollTrigger.refresh();
+    window.addEventListener('load', () => ScrollTrigger.refresh());
+  } else {
+    // GSAP not available — make everything visible immediately
+    document.querySelectorAll('.gsap-reveal, .gsap-stagger-group > *').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
     });
   }
 });
